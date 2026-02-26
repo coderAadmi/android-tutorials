@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3391043496",
+    "project_id": "android-tutorials-48b46",
+    "storage_bucket": "android-tutorials-48b46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3391043496:android:7eafcd9bf4e0f8319ccf9d",
+        "android_client_info": {
+          "package_name": "com.callmeprady.androidtutorials"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArDayufDfo1xOhHyn-15sqj_JIcfSns2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
